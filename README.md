@@ -2,7 +2,7 @@
 
 An AI-powered practice quiz & revision studio built with **React + Tailwind CSS**, **Python + Flask**, **MySQL**, **PyMuPDF**, **Tesseract OCR**, **LLM API**  and **Chart.js**.
 
-> **Note:** "LLP API" in the project prompt has been implemented as a configurable **LLM API** (`GEMINI_API_KEY` or `OPENAI_API_KEY` in `backend/.env`), plus a built-in zero-token smart fallback engine so the app works immediately even without an API key.
+
 
 ## Features
 
